@@ -59,8 +59,7 @@ To install an export, keep the matching `.spr` and `.act` together in your clien
 - Item names and IDs come from metadata present in the archive. When metadata is absent, a sprite resource name or view ID may be the only available label. Display names are in the archive's language; the app does not translate them.
 - Client item metadata often has no structured equipment location. Slot information can be inferred from supported description formats. Custom descriptions or missing metadata can leave a slot unknown; unclassified headgear can be placed manually in the chosen slot. Review the selected pieces in the preview.
 - A job or gender may be absent from the archive. Garments can require an ACT file specific to the selected job. Missing pairs or unavailable part actions are reported; the exporter does not fabricate missing directions.
-- Only the selected archive is indexed, including its matching hair and job `.pal` files. Resources supplied by another GRF (such as `palette.grf`) or a loose client `data/` folder are not automatically merged. Color selectors say when no matching palettes are available.
-- The archive report lists import notes. Very large individual resources, unsafe paths, unsupported binary variants, and excessively large animation combinations are rejected with a message. Native export is limited to 10,000 referenced images and 16 million image pixels; ZIP size is limited to 128 MB. A contact sheet exceeding 8192 pixels on either axis, 32 million pixels, or the remaining ZIP budget is omitted while all selected native actions remain included. The JSON records any omitted sheets.
+- Only the selected archive is indexed, including its matching hair and job `.pal` files. 
 
 ## Credits and license
 
